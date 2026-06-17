@@ -1,4 +1,4 @@
-# PetBacker Flutter Technical Assessment – Task 1
+# PetBacker Flutter 
 ## GPS Tracker & Map Screenshot
 
 ---
